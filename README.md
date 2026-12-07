@@ -2,6 +2,10 @@
 
 # Laravel Go Semrush
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-semrush?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-semrush/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-semrush/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-semrush/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-semrush?style=flat-square)](LICENSE.md)
+
 Semrush Analytics API client for [Laravel for Go](https://go.laravel.com): domain, keyword and backlink reports, parsed from Semrush's `;`-separated CSV into rows.
 
 Go port of [jeffersongoncalves/laravel-semrush](https://github.com/jeffersongoncalves/laravel-semrush). Where the PHP package returns `[]` on failure, every report here returns an `error`: an HTTP failure or a body starting with `ERROR` (`ERROR 50 :: NOTHING FOUND`, sent with HTTP 200) is a `*semrush.APIError`.
